@@ -1,0 +1,22 @@
+SolidSprite — Third-Party Notices & Sample Asset Waivers
+
+Copyright (c) 2026 BlueCogwheel (bluecogwheel@gmail.com).
+
+All C# source code, editor tooling, and URP shaders in SolidSprite (com.bluecogwheel.solidsprite)
+are original works created by BlueCogwheel, licensed under the Mozilla Public License Version 2.0
+(MPL-2.0; see LICENSE.md), and contain zero third-party GPL, LGPL, or AGPL dependencies.
+
+Bundled Sample Assets (CC0 1.0 Universal Waiver):
+--------------------------------------------------------------------------------
+Components: Samples~/Quickstart/** and Samples~/HD2D_Sample/**
+License:    CC0 1.0 Universal (Public Domain Dedication)
+Source:     Original starter sprites and sample scenes created for SolidSprite
+            quickstart and HD-2D demonstration.
+URL:        https://creativecommons.org/publicdomain/zero/1.0/
+
+To the extent possible under law, BlueCogwheel has waived all copyright and
+related or neighboring rights to the sample scenes, material presets, and
+starter sprites under Samples~/Quickstart and Samples~/HD2D_Sample. You may
+copy, modify, distribute, and use these sample assets in personal or commercial
+projects without asking permission or providing attribution.
+--------------------------------------------------------------------------------

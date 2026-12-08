@@ -1,0 +1,16 @@
+.intent/
+.blueprint/
+.build/
+.contracts/
+.adversarial/
+.polish/
+.recon/
+.security/
+.ugly/
+.aislop/
+rea_candidates/
+reference_library/
+tests/Fixtures/
+docs/
+*.tmp
+*.log

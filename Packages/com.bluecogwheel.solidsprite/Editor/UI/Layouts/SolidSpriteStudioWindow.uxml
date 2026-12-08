@@ -1,0 +1,46 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="ss-studio-root" class="ss-root">
+        <ui:VisualElement name="ss-studio-header" class="ss-header">
+            <ui:Label text="SolidSprite Studio" class="ss-title" />
+            <ui:VisualElement name="ss-studio-toolbar" class="ss-row">
+                <ui:Button name="ss-btn-refresh" text="Refresh" tooltip="Rescan Assets/ for Sprite textures." />
+                <ui:Button name="ss-btn-empty" text="+ Empty SolidSprite" tooltip="Create an empty SolidSprite GameObject in the active Scene." />
+                <ui:Button name="ss-btn-bake" text="Bake Selected" tooltip="Bake all selected SolidSprite objects to static Mesh and Prefab assets." />
+                <ui:Button name="ss-btn-help" text="?" tooltip="Toggle quickstart workflow tips." />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:HelpBox name="ss-help-banner" text="Quickstart: 1) Pick or drop a Sprite on the left -&gt; 2) Choose a Style Preset -&gt; 3) Click Spawn in Scene or Bake Selected." message-type="Info" class="ss-hidden" />
+
+        <ui:TwoPaneSplitView name="ss-studio-split" fixed-pane-index="0" fixed-pane-initial-dimension="195" orientation="Horizontal" style="flex-grow: 1;">
+            <ui:VisualElement name="ss-left-pane" style="padding-right: 6px;">
+                <ui:VisualElement name="ss-drop-zone" class="ss-drop-zone">
+                    <ui:Label text="Drop Image / Sprite Here" />
+                    <ui:Button name="ss-btn-browse-disk" text="Browse Image..." tooltip="Pick a PNG, JPG, or PSD file from disk via Windows Explorer / Finder." style="margin-top: 4px;" />
+                </ui:VisualElement>
+                <uie:ToolbarSearchField name="ss-search-field" style="width: 100%; margin-bottom: 4px;" />
+                <ui:Label name="ss-empty-state" text="No sprites found in Assets/.&#10;Drop an image above or import a Sprite to begin." class="ss-hidden" style="white-space: normal; margin-top: 8px;" />
+                <ui:ListView name="ss-sprite-list" style="flex-grow: 1;" />
+            </ui:VisualElement>
+
+            <ui:ScrollView name="ss-right-pane" style="padding-left: 10px;">
+                <ui:Label name="ss-selected-label" text="Select a Sprite on the left or drop an image" class="ss-section-label" style="white-space: normal;" />
+                <ui:Image name="ss-preview-image" class="ss-hidden" style="width: 96px; height: 96px; margin-bottom: 8px;" />
+
+                <ui:Label text="Style Presets" class="ss-section-label" />
+                <ui:VisualElement name="ss-preset-row" class="ss-row ss-wrap">
+                    <ui:Button name="ss-preset-voxel" text="Pixel Voxel" class="ss-preset-btn" />
+                    <ui:Button name="ss-preset-standee" text="Tabletop Standee" class="ss-preset-btn" />
+                    <ui:Button name="ss-preset-smooth" text="Smooth Cutout" class="ss-preset-btn" />
+                    <ui:Button name="ss-preset-beveled" text="Beveled Cutout" class="ss-preset-btn" />
+                    <ui:Button name="ss-preset-inflated" text="Inflated Pillow" class="ss-preset-btn" />
+                    <ui:Button name="ss-preset-reset" text="Reset" class="ss-preset-btn" />
+                </ui:VisualElement>
+
+                <ui:VisualElement name="ss-controls-host" />
+                <ui:Button name="ss-btn-spawn" text="Spawn in Scene" class="ss-primary-btn" />
+                <ui:Label name="ss-status-label" style="margin-top: 6px; white-space: normal;" />
+            </ui:ScrollView>
+        </ui:TwoPaneSplitView>
+    </ui:VisualElement>
+</ui:UXML>

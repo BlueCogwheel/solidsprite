@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a bug in SolidSprite (Unity 6000.0+ URP 17+ only)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SolidSprite is maintained as a solo open-source showcase on a best-effort, as-is basis for **Unity 6000.0+ (URP 17+)** only.
+        External Pull Requests are closed by default (see `CONTRIBUTING.md`), so please report issues here rather than opening a PR.
+  - type: input
+    id: unity-version
+    attributes:
+      label: Unity & URP Version
+      description: SolidSprite supports Unity 6000.0+ with URP 17+ only.
+      placeholder: "e.g. Unity 6000.0.28f1 / URP 17.0.3"
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: SolidSprite Package Version & Install Method
+      placeholder: "e.g. v1.0.0 via OpenUPM / Git URL / .unitypackage"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps (sprite format, settings, Inspector vs Studio vs Runtime API).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console Errors / Screenshots
+      description: Paste any Unity Console stack trace or attach screenshots.

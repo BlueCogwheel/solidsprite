@@ -1,0 +1,47 @@
+{
+  "name": "com.bluecogwheel.solidsprite",
+  "version": "1.0.0",
+  "displayName": "SolidSprite",
+  "description": "Turnkey CPU-only 2D sprite to greedy-meshed 3D cutout generator for Unity 6 URP 17.",
+  "unity": "6000.0",
+  "license": "MPL-2.0",
+  "licensesUrl": "https://github.com/BlueCogwheel/solidsprite/blob/main/LICENSE.md",
+  "documentationUrl": "https://github.com/BlueCogwheel/solidsprite#readme",
+  "changelogUrl": "https://github.com/BlueCogwheel/solidsprite/blob/main/CHANGELOG.md",
+  "author": {
+    "name": "BlueCogwheel",
+    "email": "bluecogwheel@gmail.com",
+    "url": "https://github.com/BlueCogwheel"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlueCogwheel/solidsprite.git"
+  },
+  "keywords": [
+    "unity",
+    "urp",
+    "2d",
+    "3d",
+    "sprite",
+    "extrusion",
+    "mesh",
+    "hd2d",
+    "voxel",
+    "pixel-art"
+  ],
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Quickstart",
+      "description": "Zero-friction starter sprites and quickstart scene for 1-click SolidSprite testing.",
+      "path": "Samples~/Quickstart"
+    },
+    {
+      "displayName": "HD-2D Sample Scene",
+      "description": "Pre-lit Unity URP HD-2D tabletop standee sample scene with SolidSprite-URPLit and SolidSprite-URPUnlit material presets.",
+      "path": "Samples~/HD2D_Sample"
+    }
+  ]
+}

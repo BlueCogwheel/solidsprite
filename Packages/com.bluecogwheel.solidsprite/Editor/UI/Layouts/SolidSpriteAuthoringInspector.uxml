@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="ss-inspector-root" class="ss-root">
+        <ui:VisualElement name="ss-sprite-row" class="ss-row">
+            <ui:VisualElement name="ss-sprite-slot" style="flex-grow: 1;" />
+            <ui:Button name="ss-browse-btn" text="Browse..." style="width: 64px; margin-left: 4px;" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="ss-warnings-host" />
+        <ui:Label name="ss-mesh-readout" class="ss-readout ss-hidden" />
+
+        <ui:Label text="Style Presets" class="ss-section-label" />
+        <ui:VisualElement name="ss-preset-bar" class="ss-row ss-wrap">
+            <ui:Button name="ss-preset-voxel" text="Pixel Voxel" class="ss-preset-btn" />
+            <ui:Button name="ss-preset-standee" text="Tabletop Standee" class="ss-preset-btn" />
+            <ui:Button name="ss-preset-smooth" text="Smooth Cutout" class="ss-preset-btn" />
+            <ui:Button name="ss-preset-beveled" text="Beveled Cutout" class="ss-preset-btn" />
+            <ui:Button name="ss-preset-inflated" text="Inflated Pillow" class="ss-preset-btn" />
+            <ui:Button name="ss-preset-reset" text="Reset" class="ss-preset-btn" />
+        </ui:VisualElement>
+
+        <ui:Foldout name="ss-fold-extrusion" text="Extrusion &amp; Geometry" class="ss-foldout" />
+        <ui:Foldout name="ss-fold-advanced" text="Advanced Geometry &amp; Cleanup" value="false" class="ss-foldout" />
+        <ui:Foldout name="ss-fold-uv" text="UV &amp; Filtering" class="ss-foldout" />
+        <ui:Foldout name="ss-fold-materials" text="Materials &amp; Batching" class="ss-foldout" />
+
+        <ui:Foldout name="ss-fold-bake" text="Bake Output" class="ss-foldout">
+            <ui:VisualElement name="ss-bake-fields" />
+            <ui:Button name="ss-bake-btn" text="Bake Mesh &amp; Prefab" class="ss-primary-btn" />
+            <ui:HelpBox name="ss-bake-status" message-type="Info" class="ss-hidden" />
+        </ui:Foldout>
+    </ui:VisualElement>
+</ui:UXML>

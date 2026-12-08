@@ -1,0 +1,105 @@
+:root {
+    --ss-surface: var(--unity-colors-window-background);
+    --ss-surface-elevated: var(--unity-colors-box-background);
+    --ss-border: var(--unity-colors-default-border);
+    --ss-text: var(--unity-colors-default-text);
+    --ss-text-muted: rgba(210, 210, 216, 0.72);
+    --ss-accent: #38bdf8;
+    --ss-accent-hover: #0ea5e9;
+    --ss-radius-sm: 4px;
+    --ss-radius-md: 6px;
+    --ss-space-sm: 4px;
+    --ss-space-md: 8px;
+}
+
+.ss-light-theme {
+    --ss-text-muted: rgba(45, 48, 56, 0.76);
+    --ss-accent: #0284c7;
+    --ss-accent-hover: #0369a1;
+}
+
+.ss-root {
+    flex-grow: 1;
+    padding: 6px;
+}
+
+.ss-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.ss-title {
+    -unity-font-style: bold;
+    font-size: 14px;
+    color: var(--ss-text);
+}
+
+.ss-row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.ss-wrap {
+    flex-wrap: wrap;
+}
+
+.ss-section-label {
+    -unity-font-style: bold;
+    margin-top: 6px;
+    margin-bottom: 4px;
+    color: var(--ss-text);
+}
+
+.ss-foldout {
+    margin-top: 4px;
+    margin-bottom: 2px;
+    border-width: 1px;
+    border-color: var(--ss-border);
+    border-radius: var(--ss-radius-sm);
+    padding: 4px;
+}
+
+.ss-drop-zone {
+    border-width: 1px;
+    border-color: var(--ss-border);
+    border-radius: var(--ss-radius-md);
+    padding: 8px;
+    margin-bottom: 6px;
+    align-items: center;
+    background-color: var(--ss-surface-elevated);
+}
+
+.ss-drop-zone--active {
+    border-color: var(--ss-accent);
+}
+
+.ss-primary-btn {
+    height: 28px;
+    margin-top: 8px;
+    border-radius: var(--ss-radius-sm);
+    -unity-font-style: bold;
+}
+
+.ss-preset-btn {
+    margin-right: 4px;
+    margin-bottom: 4px;
+}
+
+.ss-readout {
+    margin-top: 4px;
+    margin-bottom: 4px;
+    padding: 4px 6px;
+    border-width: 1px;
+    border-color: var(--ss-border);
+    border-radius: var(--ss-radius-sm);
+    color: var(--ss-text-muted);
+    font-size: 11px;
+    white-space: normal;
+    flex-shrink: 1;
+}
+
+.ss-hidden {
+    display: none;
+}

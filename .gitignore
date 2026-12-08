@@ -1,0 +1,44 @@
+# AI harness & local dev artifacts (never commit)
+.intent/
+.blueprint/
+.build/
+.contracts/
+.adversarial/
+.polish/
+.recon/
+.security/
+.ugly/
+rea_candidates/
+reference_library/
+.aislop/
+.env
+.env.*
+tests/Fixtures/
+
+# .NET & Python build/cache artifacts
+bin/
+obj/
+.pytest_cache/
+__pycache__/
+*.pyc
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Unity local project folders
+Library/
+Temp/
+Logs/
+UserSettings/
+MemoryCaptures/
+.utmp/
+*.csproj
+!src/SolidSprite.Core/SolidSprite.Core.csproj
+!tests/SolidSprite.Tests/SolidSprite.Tests.csproj
+!tests/SolidSprite.CliSmoke/SolidSprite.CliSmoke.csproj
+
+# OS noise
+.DS_Store
+Thumbs.db

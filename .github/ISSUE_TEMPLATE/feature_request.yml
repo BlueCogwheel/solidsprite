@@ -1,0 +1,16 @@
+name: Feature Request / Feedback
+description: Suggest an improvement or share feedback (solo showcase — best-effort triage)
+title: "[Feedback]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SolidSprite v1.0.0 is maintained as a solo showcase (external PRs are closed by default). Suggestions are welcome for future consideration!
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see?
+      description: Describe the workflow or use case.
+    validations:
+      required: true
