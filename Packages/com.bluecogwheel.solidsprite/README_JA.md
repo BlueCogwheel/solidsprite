@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BlueCogwheel/solidsprite/main/docs/media/solidsprite_logo.png" alt="SolidSprite logo" width="96" />
+</p>
+
 # SolidSprite — Unity URP向け 2Dスプライト立体化メッシャー
 
 SolidSpriteは、単体PNG、`Multiple`モードのスプライトシート、`SpriteAtlas`、PSDスプライトから、水密で軽量な3D切り出しメッシュを生成し、Unity 6 (URP 17) 対応のSRP Batcher互換マテリアルと組み合わせて1クリックでベイクできるUnityエディタプラグインです。

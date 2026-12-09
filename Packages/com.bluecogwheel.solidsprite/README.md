@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BlueCogwheel/solidsprite/main/docs/media/solidsprite_logo.png" alt="SolidSprite logo" width="96" />
+</p>
+
 # SolidSprite — 2D Sprite to Solid 3D Cutout Mesher for Unity URP
 
 SolidSprite converts standalone PNGs, `Multiple`-mode sliced spritesheets, `SpriteAtlas` entries, and PSD-imported sprites into lean, watertight 3D cutout meshes with turnkey Unity 6 (URP 17) SRP-Batcher-compatible materials.

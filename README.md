@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/media/solidsprite_logo.png" alt="SolidSprite logo" width="112" />
+</p>
+
 <h1 align="center">SolidSprite</h1>
 
 <p align="center">
