@@ -28,7 +28,7 @@
 
 SolidSprite は、単体 PNG、`Multiple` モードのスプライトシート、`SpriteAtlas`、PSD/PSB スプライトから水密で軽量な 3D 切り出しメッシュを生成し、Unity 6 (URP 17) の SRP Batcher 互換マテリアルと組み合わせて 1 クリックで `.asset` メッシュ & `.prefab` にベイクできるオープンソースツールです。ランタイム API（`SolidSpriteRuntimeBuilder.BuildMesh`）にも対応しています。
 
-| ドラッグ＆ドロップ・リアルタイム影 | ベベル / 膨らみ造形・背面スプライト | グリーディメッシュ・アトラス UV 保護 |
+| ドラッグ＆ドロップ・リアルタイム影 | ベベル / 膨らみ造形・背面スプライト | 単純押し出し vs グリーディ比較 |
 | :---: | :---: | :---: |
 | ![Sceneへのドラッグ＆ドロップ](docs/media/dragdrop_shadow.gif) | ![立体レリーフと背面スプライト](docs/media/relief_backsprite.gif) | ![ワイヤーフレームとUVクランプ](docs/media/atlas_wireframe.gif) |
 

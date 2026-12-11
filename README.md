@@ -28,7 +28,7 @@
 
 SolidSprite turns standalone PNGs, `Multiple`-mode sliced spritesheets, `SpriteAtlas` entries, and layered PSD/PSB sprites into lean, watertight 3D cutout meshes with SRP-Batcher-compatible Unity 6 URP 17 materials—baked in one click to static `.asset` meshes and `.prefab`s, or built dynamically via C# at runtime.
 
-| Drag-Drop & Live Shadows | Bevel / Inflate & BackSprite | Greedy Mesh & Atlas UV Isolation |
+| Drag-Drop & Live Shadows | Bevel / Inflate & BackSprite | Naive vs. Greedy Wireframe |
 | :---: | :---: | :---: |
 | ![Drag and drop into Scene](docs/media/dragdrop_shadow.gif) | ![Curved relief and back sprite](docs/media/relief_backsprite.gif) | ![Wireframe and atlas UV clamping](docs/media/atlas_wireframe.gif) |
 
